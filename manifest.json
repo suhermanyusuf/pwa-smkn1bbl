@@ -1,0 +1,33 @@
+{
+  "name": "Portal - SMKN 1 Bambalamutu",
+  "short_name": "SMKN 1 Bambalamutu",
+  "description": "Portal UPTD SMKN 1 Bambalamutu",
+  "start_url": "https://e-smkn1bbl.blogspot.com/",
+  "scope": "https://e-smkn1bbl.blogspot.com/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#1a237e",
+  "lang": "id",
+  "categories": ["education", "school"],
+  "icons": [
+    {
+      "src": "https://suhermanyusuf.github.io/pwa-smkn1bbl/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://suhermanyusuf.github.io/pwa-smkn1bbl/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://suhermanyusuf.github.io/pwa-smkn1bbl/icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
